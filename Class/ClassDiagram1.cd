@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CoMelFoodWars.Customers">
+    <Position X="2.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAIgAAAAIAAAAAQQAAAAFAAAAAQAAAAAAAAA=</HashCode>
+      <FileName>Class\Customers.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="orderItem" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="CoMelFoodWars.Items">
+    <Position X="5.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABgAAAAYAAAAAAAAAAAQYAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Class\Items.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CoMelFoodWars.Players">
+    <Position X="9.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABgAAAAIAAAAAAAAAAAQQAAAAGAAAAAgAAAAAAAQA=</HashCode>
+      <FileName>Class\Players.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="time" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="CoMelFoodWars.Beverages">
+    <Position X="5.5" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAgAAAAIAAAQAAAAAgAAAAIAAAAAAAAAA=</HashCode>
+      <FileName>Class\Beverages.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CoMelFoodWars.Foods">
+    <Position X="3.5" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAQAAAAAAQABAAAAAQAAAAAA=</HashCode>
+      <FileName>Class\Foods.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Field Name="listIngredients" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="CoMelFoodWars.Merchandise">
+    <Position X="7.5" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAQAAAAQAAgAAAAIAAAAAAAAAAAAA=</HashCode>
+      <FileName>Class\Merchandise.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CoMelFoodWars.Time">
+    <Position X="12" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAAAAAAAAAAoAAAQIAAAAAACIAAAAiAAAAAAA=</HashCode>
+      <FileName>Class\Time.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CoMelFoodWars.Ingredients">
+    <Position X="3.5" Y="9.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAIAAAAAAAAAAAQQAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Class\Ingredients.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

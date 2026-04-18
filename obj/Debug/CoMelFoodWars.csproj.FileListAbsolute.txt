@@ -1,0 +1,64 @@
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\bin\Debug\CoMelFoodWars.exe.config
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\bin\Debug\CoMelFoodWars.exe
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\bin\Debug\CoMelFoodWars.pdb
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.AssemblyReference.cache
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.Properties.Resources.resources
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.GenerateResource.cache
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.CoreCompileInputs.cache
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.exe
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.pdb
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormStageTest.resources
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\Interop.MediaPlayer.dll
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\Interop.WMPLib.dll
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.ResolveComReference.cache
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormStart.resources
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\bin\Debug\AudioSwitcher.AudioApi.CoreAudio.dll
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\bin\Debug\AudioSwitcher.AudioApi.dll
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormListMode.resources
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormSettings.resources
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormLoadPlayer.resources
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoo.1CDE7116.Up2Date
+E:\School\Kuliah\Semester 2\Object Oriented Programming\Project UAS\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormCredit.resources
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\bin\Debug\CoMelFoodWars.exe.config
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\bin\Debug\CoMelFoodWars.exe
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\bin\Debug\CoMelFoodWars.pdb
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\bin\Debug\AudioSwitcher.AudioApi.CoreAudio.dll
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\bin\Debug\AudioSwitcher.AudioApi.dll
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.AssemblyReference.cache
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\Interop.MediaPlayer.dll
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\Interop.WMPLib.dll
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.ResolveComReference.cache
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormCredit.resources
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormListMode.resources
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormSettings.resources
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormLoadPlayer.resources
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormStageTest.resources
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormStart.resources
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.Properties.Resources.resources
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.GenerateResource.cache
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoo.1CDE7116.Up2Date
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.exe
+C:\Users\ASUS\Downloads\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.pdb
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\bin\Debug\CoMelFoodWars.exe.config
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\bin\Debug\CoMelFoodWars.exe
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\bin\Debug\CoMelFoodWars.pdb
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\bin\Debug\AudioSwitcher.AudioApi.CoreAudio.dll
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\bin\Debug\AudioSwitcher.AudioApi.dll
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.AssemblyReference.cache
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.exe.config
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\Interop.MediaPlayer.dll
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\Interop.WMPLib.dll
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.ResolveComReference.cache
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormCredit.resources
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormListMode.resources
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormSettings.resources
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormLoadPlayer.resources
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormStageTest.resources
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.FormStart.resources
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.Properties.Resources.resources
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.GenerateResource.cache
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.csproj.CoreCompileInputs.cache
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoo.1CDE7116.Up2Date
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.exe
+C:\PRIBADI\KULIAH\SEMESTER 2\OOP\33_CoMel\CoMelFoodWars\CoMelFoodWars\obj\Debug\CoMelFoodWars.pdb
